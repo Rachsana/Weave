@@ -4,7 +4,7 @@ A full-stack real-time document collaboration app — React, Node.js, Socket.IO,
 
 **[Live Demo](#)** · **[Repository](https://github.com/Rachsana/Myrealtimeeditor)**
 
-> Replace the Live Demo link above once deployed.
+
 
 ## 🔥 Features
 
@@ -166,4 +166,6 @@ Open http://localhost:5173
 
 ## 📄 License
 
-MIT
+MIT 
+
+Made by - Rachna Patel :)
